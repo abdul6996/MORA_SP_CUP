@@ -4,6 +4,7 @@
 
 ## Final VISION_HUNTERS deliverables — 13 September 2026
 
+- [Start here: complete ML/CV learning guide and competition-day runbook](PROJECT_LEARNING_GUIDE.md)
 - [Model selection, training, fine-tuning, every measured step and noise-level score, and overfitting evidence](scripts/reports/final/MODEL_GUIDE.md)
 - [Final 20 denoised images, image list, and checksums](final_output/IMAGE_LIST.md)
 - [Download the selected weights and image-only submission ZIP](https://github.com/abdul6996/MORA_SP_CUP/releases/tag/denoising-final-2026-09-13)
