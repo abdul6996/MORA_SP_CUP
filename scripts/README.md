@@ -6,6 +6,11 @@ is `checkpoints/VISION_HUNTERS_w128_s20000.pt`, supplied as a GitHub release ass
 Specify that checkpoint explicitly; `selected.pt` below remains the historical
 width-32 development selection. The notes below document the earlier workflow.
 
+For a concept-by-concept explanation and commands for a **new competition image
+collection**, start with [PROJECT_LEARNING_GUIDE.md](../PROJECT_LEARNING_GUIDE.md).
+The new [package_image_collection.py](package_image_collection.py) verifies and
+packages arbitrary incoming IDs; the older packager below is limited to 461–480.
+
 This is an experimental solution under development, not a frozen competition submission.
 Team: **VISION_HUNTERS**.
 All custom code is inside `scripts/`. The official baseline/evaluator are unchanged
